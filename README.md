@@ -1,4 +1,4 @@
-# 🌍 Gamma Earth S2DR3 - Sentinel-2 Deep Resolution 3.0
+# Gamma Earth S2DR3 - Sentinel-2 Deep Resolution 3.0
 
 ### Super-resolução eficaz de 10 bandas para imagens únicas do Sentinel-2
 
@@ -12,7 +12,7 @@ Todos os créditos sobre o modelo e metodologia de super-resolução são devido
 
 ---
 
-## 🔍 O que o módulo S2DR3 faz:
+## O que o módulo S2DR3 faz:
 
 O módulo **S2DR3** realiza uma **super-resolução de imagem única**, ampliando as bandas espectrais de uma cena Sentinel-2 L2A (ou L1C) das resoluções originais de 10m, 20m e 60m por pixel para **1 metro por pixel (1m/px)**.
 
@@ -20,7 +20,7 @@ Este processo gera imagens multiespectrais com detalhes significativamente aumen
 
 ---
 
-## ⚙️ Fluxo da adaptação:
+## Fluxo da adaptação:
 
 1. **Seleção automática da melhor imagem** no Google Earth Engine (GEE) baseada na menor cobertura de nuvens para a área de interesse.
 2. **Processamento da imagem** pelo modelo S2DR3.
@@ -28,7 +28,7 @@ Este processo gera imagens multiespectrais com detalhes significativamente aumen
 
 ---
 
-## 📁 Produtos gerados:
+## Produtos gerados:
 
 Após a execução, são gerados quatro arquivos no diretório `/content/output`:
 
@@ -39,7 +39,7 @@ Após a execução, são gerados quatro arquivos no diretório `/content/output`
 
 ---
 
-## 📊 Ordem das bandas no produto multiespectral:
+## Ordem das bandas no produto multiespectral:
 
 - **B02** (Azul)
 - **B03** (Verde)
@@ -54,17 +54,17 @@ Após a execução, são gerados quatro arquivos no diretório `/content/output`
 
 ---
 
-## 📸 Demonstração Visual
+## Demonstração Visual
 
 A imagem abaixo ilustra a comparação entre a resolução original da cena Sentinel-2 (à esquerda) e o resultado obtido após a aplicação do modelo **S2DR3** (à direita), com resolução aprimorada para **1 metro por pixel**.
 
 ![Demonstração da Super-Resolução](./demonstracao.png)
 
-> 🔎 À esquerda: Sentinel-2 original | À direita: Resultado S2DR3
+>  À esquerda: Sentinel-2 original | À direita: Resultado S2DR3
 
 ---
 
-## 📖 Créditos:
+## Créditos:
 
 - Modelo: **Gamma Earth** ([Artigo original](https://medium.com/@ya_71389/sentinel-2-deep-resolution-3-0-c71a601a2253))
 - Implementação adicional: ([Samuel Santos](https://github.com/samuel-c-santos))
@@ -73,7 +73,7 @@ Este projeto é apenas uma adaptação demonstrativa para fins educacionais e de
 
 ---
 
-## 📬 Contato:
+## Contato:
 
 Para informações sobre licenciamento ou uso comercial do S2DR3, entre em contato com a Gamma Earth:  
 📧 **info@gamma.earth**
